@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE student SYSTEM "student.dtd">
+
+<student id="1647051">
+    <name>Jethro Chuka</name>
+    <department>Computer Science</department>
+    <category>Direct Entry</category>
+    <level>200</level>
+    <graduationYear>2026</graduationYear>
+    <generatedDateTime></generatedDateTime>
+    <courses>
+        <course code="CSC303">
+            <title>Database Systems</title>
+            <score>80</score>
+        </course>
+        <course code="CSC304">
+            <title>Operating Systems</title>
+            <score>83</score>
+        </course>
+        <course code="CSC305">
+            <title>Computer Networks</title>
+            <score>81</score>
+        </course>
+        <course code="CSC306">
+            <title>Software Engineering</title>
+            <score>83</score>
+        </course>
+        <course code="CSC307">
+            <title>Artificial Intelligence</title>
+            <score>77</score>
+        </course>
+    </courses>
+</student>

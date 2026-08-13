@@ -1,0 +1,23 @@
+=================================================================
+                   OFFICIAL STUDENT REPORT                       
+=================================================================
+Student ID        : 123
+Full Name         : Jethro Chuka
+Department        : Computer Science
+Academic Category : Direct Entry
+Current Level     : 200
+Graduation Year   : 2026
+Generated Date    : 2026-08-13 23:46:16
+-----------------------------------------------------------------
+CODE       | COURSE TITLE                 | SCORE   | GRADE
+-----------------------------------------------------------------
+CSC303     | Database Systems             | 80      | A    
+CSC304     | Operating Systems            | 83      | A    
+CSC305     | Computer Networks            | 81      | A    
+CSC306     | Software Engineering         | 83      | A    
+CSC307     | Artificial Intelligence      | 77      | A    
+-----------------------------------------------------------------
+Total Courses Enrolled  : 5
+Cumulative Average      : 80.80%
+Academic Standing       : PASSED
+=================================================================
